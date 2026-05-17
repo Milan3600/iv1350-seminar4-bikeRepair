@@ -1,0 +1,82 @@
+Repair order updated:
+Repair Order ID: 0
+State: NEWLY_CREATED
+Customer: 
+name: John, 
+email: john123@gmail.com, 
+phone number: 072123456, 
+bike details: brand: xTreme, model: W40, serial number: ABC123
+Problem: Faulty gear shifter
+Created: 2026-05-17T20:24:53.877779500
+Estimated completion: 2026-05-24T20:24:53.877779500
+Diagnostic report:
+Diagnostic report created: 2026-05-17T20:24:53.881226900
+Diagnostic Tasks: 
+Name: Basic Tune-up| Description: Inspection of gears, brakes, chains, tires. Includes adjusments and lubrication| Cost: 45.0 EUR| Result: PASSED
+Name: Wheel truing| Description: Checks wheels for wobble and adjusts spoke tension.| Cost: 13.0 EUR| Result: AWAITING_TECHNICIAN
+Repair tasks:
+Total cost: 
+
+----------------------
+Repair order updated:
+Repair Order ID: 0
+State: NEWLY_CREATED
+Customer: 
+name: John, 
+email: john123@gmail.com, 
+phone number: 072123456, 
+bike details: brand: xTreme, model: W40, serial number: ABC123
+Problem: Faulty gear shifter
+Created: 2026-05-17T20:24:53.877779500
+Estimated completion: 2026-05-24T20:24:53.877779500
+Diagnostic report:
+Diagnostic report created: 2026-05-17T20:24:53.881226900
+Diagnostic Tasks: 
+Name: Basic Tune-up| Description: Inspection of gears, brakes, chains, tires. Includes adjusments and lubrication| Cost: 45.0 EUR| Result: PASSED
+Name: Wheel truing| Description: Checks wheels for wobble and adjusts spoke tension.| Cost: 13.0 EUR| Result: PASSED
+Repair tasks:
+Total cost: 
+
+----------------------
+Repair order updated:
+Repair Order ID: 0
+State: READY_FOR_APPROVAL
+Customer: 
+name: John, 
+email: john123@gmail.com, 
+phone number: 072123456, 
+bike details: brand: xTreme, model: W40, serial number: ABC123
+Problem: Faulty gear shifter
+Created: 2026-05-17T20:24:53.877779500
+Estimated completion: 2026-05-24T20:24:53.877779500
+Diagnostic report:
+Diagnostic report created: 2026-05-17T20:24:53.881226900
+Diagnostic Tasks: 
+Name: Basic Tune-up| Description: Inspection of gears, brakes, chains, tires. Includes adjusments and lubrication| Cost: 45.0 EUR| Result: PASSED
+Name: Wheel truing| Description: Checks wheels for wobble and adjusts spoke tension.| Cost: 13.0 EUR| Result: PASSED
+Repair tasks:
+Name: Fix gear shifter, Description: Replace worn components and adjust gear indexing, Cost: 28.0 EUR, State: INCOMPLETE
+Total cost: 86.0 EUR
+
+----------------------
+Repair order updated:
+Repair Order ID: 0
+State: ACCEPTED
+Customer: 
+name: John, 
+email: john123@gmail.com, 
+phone number: 072123456, 
+bike details: brand: xTreme, model: W40, serial number: ABC123
+Problem: Faulty gear shifter
+Created: 2026-05-17T20:24:53.877779500
+Estimated completion: 2026-05-24T20:24:53.877779500
+Diagnostic report:
+Diagnostic report created: 2026-05-17T20:24:53.881226900
+Diagnostic Tasks: 
+Name: Basic Tune-up| Description: Inspection of gears, brakes, chains, tires. Includes adjusments and lubrication| Cost: 45.0 EUR| Result: PASSED
+Name: Wheel truing| Description: Checks wheels for wobble and adjusts spoke tension.| Cost: 13.0 EUR| Result: PASSED
+Repair tasks:
+Name: Fix gear shifter, Description: Replace worn components and adjust gear indexing, Cost: 28.0 EUR, State: INCOMPLETE
+Total cost: 86.0 EUR
+
+----------------------

@@ -1,0 +1,9 @@
+Exception thrown on 17 May 2026, 20:24:53: Could not retrieve customer
+se.kth.iv1350.bikerepair.controller.OperationFailedException: Could not retrieve customer
+	at se.kth.iv1350.bikerepair.controller.Controller.findCustomer(Controller.java:69)
+	at se.kth.iv1350.bikerepair.view.View.exampleAllSystemOperations(View.java:73)
+	at se.kth.iv1350.bikerepair.startup.Main.main(Main.java:30)
+Caused by: se.kth.iv1350.bikerepair.integration.CustomerRegistryException: CustomerRegistry is unavailable at the moment
+	at se.kth.iv1350.bikerepair.integration.CustomerRegistry.findCustomer(CustomerRegistry.java:39)
+	at se.kth.iv1350.bikerepair.controller.Controller.findCustomer(Controller.java:61)
+	... 2 more
