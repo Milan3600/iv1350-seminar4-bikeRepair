@@ -58,7 +58,10 @@ import java.util.List;
         customers.add(new CustomerDTO("Richard", "rd021@gmail.com", "076132418",
         new BikeDTO("eBike", "M3", "XYZ092")));
     }
-    
-    
-    
+ 
+    void clearForTest()
+    {
+        customers.clear();
+        addCustomers();
+    }
 }

@@ -39,4 +39,14 @@ public class RegistryCreator
         return repairOrderRegistry;
     }
     
+    
+    /**
+     * Resets the registries to their initial test state.
+     * This method is intended only for unit testing.
+     */
+    public void resetForTest()
+    {
+        CustomerRegistry.getInstance().clearForTest();
+        RepairOrderRegistry.getInstance().clearForTest();
+    }
 }

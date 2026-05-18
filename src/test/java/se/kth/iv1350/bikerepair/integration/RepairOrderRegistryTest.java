@@ -20,6 +20,7 @@ public class RepairOrderRegistryTest {
     public void setUp() 
     {
         repairOrderRegistry = RepairOrderRegistry.getInstance();
+        repairOrderRegistry.clearForTest();
         repairOrder = new RepairOrder(
         new RepairOrderCreateDTO("The bell is broken", "072123456", "AX21"),
         new CustomerDTO("Ronald", "ron123@gmail.com", "072123456", 

@@ -29,6 +29,7 @@ public class ControllerTest {
     {
         printer = new Printer();
         registryCreator = new RegistryCreator();
+        registryCreator.resetForTest();
         contr = new Controller(registryCreator, printer);
         repairOrderDTO = new RepairOrderCreateDTO("Broken steering wheel", "076132418", "XYZ092");
     }

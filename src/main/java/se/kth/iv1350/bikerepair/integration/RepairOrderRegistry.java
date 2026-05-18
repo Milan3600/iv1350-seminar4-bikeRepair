@@ -14,7 +14,7 @@ import se.kth.iv1350.bikerepair.model.RepairOrder;
     private List<RepairOrder> repairOrders;
     private int amountOfRepairOrders;
       
-      
+    
     private RepairOrderRegistry()
     {
         repairOrders = new ArrayList<>();
@@ -93,4 +93,8 @@ import se.kth.iv1350.bikerepair.model.RepairOrder;
         }
     }
     
+    void clearForTest()
+    {
+        repairOrders.clear();
+    }
   }
